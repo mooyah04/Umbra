@@ -2,6 +2,11 @@
 
 All notable changes to the WoWUmbra.gg addon are recorded here.
 
+## [0.3.149] - 2026-12-12
+
+### Changed
+- Bundled grade data refreshed (automated daily release).
+
 ## [0.3.148] - 2026-11-22
 
 ### Changed
